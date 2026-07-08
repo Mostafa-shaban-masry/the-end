@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>نجونا أخيراً 🎓</title>
+    <meta name="description" content="هدية تفاعلية صغيرة للاحتفال بانتهاء الثانوية." />
+
+    <!-- Bootstrap 5 (RTL) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet" />
+
+    <!-- Google Fonts: Cairo & Tajawal (تفتح عربي) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+    <!-- ملف التنسيقات -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ===== أشكال عائمة مزخرفة في الخلفية ===== -->
+    <div class="bg-shapes" aria-hidden="true">
+        <span class="shape shape-1"></span>
+        <span class="shape shape-2"></span>
+        <span class="shape shape-3"></span>
+        <span class="shape shape-4"></span>
+        <span class="shape shape-5"></span>
+    </div>
+
+    <!-- ===== زر الموسيقى ===== -->
+    <button id="musicBtn" class="music-btn" aria-label="تشغيل الموسيقى" title="تشغيل / إيقاف الموسيقى">
+        <span class="music-icon">♪</span>
+        <span class="music-label">موسيقى</span>
+    </button>
+
+    <!-- ===== زر تبديل الثيم (داكن / فاتح) ===== -->
+    <button id="themeBtn" class="theme-btn" aria-label="تبديل الوضع الداكن" title="داكن / فاتح">
+        <span class="theme-icon">🌙</span>
+    </button>
+    <!-- موسيقى الخلفية (تشغيل يدوي فقط) -->
+    <audio id="bgMusic" loop preload="none">
+        <source src="music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- ===== شريط التقدم عند التمرير ===== -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- ===================================================== -->
+    <!-- القسم الرئيسي / الهيرو                                  -->
+    <!-- ===================================================== -->
+    <header class="hero" id="hero">
+        <div class="container hero-inner text-center">
+            <div class="hero-badge fade-up">🎓</div>
+            <h1 class="hero-title fade-up">
+                نجونا أخيراً<br />
+                <span class="gradient-text">من الثانوية</span>
+            </h1>
+            <p class="hero-subtitle fade-up">
+                كانت رحلة طويلة…<br />
+                بس أخيراً وصلنا.
+            </p>
+            <button id="openBtn" class="btn-premium ripple fade-up">
+                <span class="btn-emoji">✨</span> افتح ذكرياتنا
+            </button>
+        </div>
+        <div class="scroll-hint fade-up" aria-hidden="true">
+            <span></span>
+        </div>
+    </header>
+
+    <!-- ===================================================== -->
+    <!-- القسم 2: التايملاين التفاعلي                           -->
+    <!-- ===================================================== -->
+    <section class="section timeline-section" id="timeline">
+        <div class="container">
+            <h2 class="section-title reveal">رحلتنا الصغيرة</h2>
+            <p class="section-subtitle reveal">شوية لحظات غالباً مش هنساها.</p>
+
+            <div class="timeline">
+
+                <article class="timeline-card reveal" data-side="left">
+                    <div class="card-glass">
+                        <div class="card-emoji">📚</div>
+                        <h3>البداية</h3>
+                        <p>
+                            فاكره اول يوم    <br />
+                            خطط كتير…<br />
+                            توتر كتير…<br />
+                            توقعات أكتر 😂
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-card reveal" data-side="right">
+                    <div class="card-glass">
+                        <div class="card-emoji">😵</div>
+                        <h3>الأيام الصعبة</h3>
+                        <p>
+                            كان في أيام مجرد فتح الكتاب كان شعوره زي حجر علي الصدر.<br /><br />
+                            بس بطريقة ما…<br />
+                            عدّينا.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-card reveal" data-side="left">
+                    <div class="card-glass">
+                        <div class="card-emoji">😂</div>
+                        <h3>لحظات هزار</h3>
+                        <p>
+                            مهما زاد التوتر…<br /><br />
+                            كان دايماً فيه مكان للهزار.<br /><br />
+                            تمام…<br />
+                            عموما انا صاحب الدم خفيف هنا فانا اللي كنت بهزر 😂
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-card reveal" data-side="right">
+                    <div class="card-glass">
+                        <div class="card-emoji">🎓</div>
+                        <h3>خط النهاية</h3>
+                        <p>
+                            وإحنا هنا…<br /><br />
+                            مفيش امتحانات تاني.<br />
+                            مفيش منبّه الساعة 6 الصبح.<br />
+                            مفيش سماع:<br />
+                            <strong>"روح ذاكر!"</strong> 😂
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- القسم 3: الكويز المرح                                  -->
+    <!-- ===================================================== -->
+    <section class="section quiz-section" id="quiz">
+        <div class="container">
+            <h2 class="section-title reveal">كويز سريع 😎</h2>
+            <p class="section-subtitle reveal">من غير درجات. اختاري اللي يريحك بس.</p>
+
+            <div class="quiz-wrapper reveal">
+                <!-- التقدم -->
+                <div class="quiz-progress">
+                    <div class="quiz-progress-bar" id="quizProgressBar"></div>
+                </div>
+                <p class="quiz-counter" id="quizCounter">1 / 5</p>
+
+                <!-- كروت الكويز (يحقنها JS) -->
+                <div id="quizRoot" class="quiz-root"></div>
+
+                <!-- التنقل -->
+                <div class="quiz-nav">
+                    <button class="btn-ghost" id="quizPrev" disabled>→ السابق</button>
+                    <button class="btn-ghost" id="quizSkip">تخطي ←</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- قسم: افتحي لما… (رسائل دافئة خفيفة)                   -->
+    <!-- ===================================================== -->
+    <section class="section openwhen-section" id="openwhen">
+        <div class="container">
+            <h2 class="section-title reveal">افتحي لما… 💌</h2>
+            <p class="section-subtitle reveal">دي لمسات صغيرة، افتحي اللي يحصلك وقتها.</p>
+
+            <div class="ow-grid">
+                <article class="ow-card glass-card reveal" tabindex="0">
+                    <div class="ow-emoji">😂</div>
+                    <h3 class="ow-title">افتحي لما تحسي بالملل</h3>
+                    <p class="ow-message">
+                        روحي شوفي حاجة تضحكك، أو فتكري إني لسه فاكر الهبل اللي عملناه سوا.
+                        ولو زهقتِ أوي… رجّعي شغّلي الموسيقى وابتسمي 😄
+                    </p>
+                    <span class="ow-hint">اضغطي لتفتحي 💛</span>
+                </article>
+
+                <article class="ow-card glass-card reveal" tabindex="0">
+                    <div class="ow-emoji">💭</div>
+                    <h3 class="ow-title">افتحي لما تفكري "هو انا بجد سعيت "</h3>
+                    <p class="ow-message">
+                        أيوة. وحتى وأنتِ مش سائلة، أنا هنا.
+                        مش دايماً بلاقي الطريقة الصح أقول بيها، بس ده أقرب حاجة 😌
+                    </p>
+                    <span class="ow-hint">اضغطي لتفتحي 💛</span>
+                </article>
+
+                <article class="ow-card glass-card reveal" tabindex="0">
+                    <div class="ow-emoji">💛</div>
+                    <h3 class="ow-title">افتحي لما تحتاجي تشجيع</h3>
+                    <p class="ow-message">
+                        إنتي أقوى مما تتخيلي، وربنا هيكرمك.
+                        خدي نفسك، استمتعي، وخليكِ فخورة بنفسك زي ما أنا فخور بيكِ.
+                    </p>
+                    <span class="ow-hint">اضغطي لتفتحي 💛</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- الرسالة الأخيرة                                        -->
+    <!-- ===================================================== -->
+    <section class="section message-section" id="message">
+        <div class="container">
+            <div class="glass-card message-card reveal">
+                <div class="message-emoji">💛</div>
+                <h2 class="message-title">كلمة صغيرة</h2>
+                <p class="message-text">
+                    كنت عايز بس تعرفي إنك اشتغلتي بجد.<br /><br />
+                    مهما كانت نتيجتك…<br />
+                    إنتي فعلاً عملتي اللي عليكِ.<br /><br />
+                    دلوقتي وقت الراحة أخيراً.<br />
+                    إطلعي.<br />
+                    ابتسمي.<br />
+                    استمتعي بإجازتك.<br /><br />
+                    وارجوكِ…<br />
+                    <strong>من غير مذاكرة لسنة كاملة 😂📚</strong>
+                </p>
+                <p class="message-footnote">
+                    ولو زعجتك تاني…<br />
+                    نرّمي اللوم على الآثار الجانبية للثانوية 😂
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- شاشة النهاية                                           -->
+    <!-- ===================================================== -->
+    <section class="section ending-section" id="ending">
+        <div class="container text-center">
+            <div class="ending-badge reveal">🎓</div>
+            <h2 class="ending-title reveal">ناجية الثانوية الرسمية</h2>
+            <p class="ending-sub reveal">
+                إنتي استحقتيها. وافرحي بيها 😌
+            </p>
+            <p class="ending-sign reveal">صُنع بـ 💛… عرفيّني إنتي ايه رائيك  😂</p>
+            <button class="btn-premium ripple reveal" id="replayBtn">
+                <span class="btn-emoji">🔁</span> شغّلي التجربة تاني
+            </button>
+        </div>
+
+        <!-- كانفس الكونفيتي -->
+        <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+    </section>
+
+    <!-- ===== طبقات الكونفيتي / الرسائل ===== -->
+    <div id="floatingLayer" class="floating-layer" aria-hidden="true"></div>
+    <div id="popupToast" class="popup-toast" role="status" aria-live="polite"></div>
+
+    <!-- Bootstrap bundle (من غير jQuery) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
